@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="48"
+   height="48"
+   viewBox="0 0 48 48"
+   version="1.1"
+   id="svg5"
+   inkscape:version="1.4.4 (dcaf3e7d9e, 2026-05-05)"
+   sodipodi:docname="modrinth-app.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview7"
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1.0"
+     inkscape:pageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:document-units="px"
+     showgrid="false"
+     units="px"
+     height="64px"
+     inkscape:zoom="16.875"
+     inkscape:cx="23.97037"
+     inkscape:cy="24"
+     inkscape:window-width="1920"
+     inkscape:window-height="1012"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg5"
+     inkscape:showpageshadow="2"
+     inkscape:deskcolor="#d1d1d1" />
+  <defs
+     id="defs2">
+    <linearGradient
+       id="linearGradient4"
+       inkscape:collect="always">
+      <stop
+         style="stop-color:#27bf3a;stop-opacity:1;"
+         offset="0"
+         id="stop3" />
+      <stop
+         style="stop-color:#97da79;stop-opacity:1;"
+         offset="1"
+         id="stop4" />
+    </linearGradient>
+    <linearGradient
+       inkscape:collect="always"
+       id="linearGradient1788">
+      <stop
+         style="stop-color:#232223;stop-opacity:1;"
+         offset="0"
+         id="stop1784" />
+      <stop
+         style="stop-color:#49484d;stop-opacity:1"
+         offset="1"
+         id="stop1786" />
+    </linearGradient>
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient1788"
+       id="linearGradient1132"
+       x1="14.378189"
+       y1="13.763627"
+       x2="2.8540053"
+       y2="2.8540063"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(2.6456693,0,0,2.6456693,1.6000014,1.6000027)" />
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient4"
+       id="linearGradient5"
+       x1="25.999996"
+       y1="26.000254"
+       x2="6.892437"
+       y2="5.3673944"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="scale(1.5)" />
+  </defs>
+  <circle
+     style="fill:url(#linearGradient1132);stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:16.8, 1.4"
+     id="path846"
+     cx="24"
+     cy="24"
+     r="21" />
+  <path
+     d="M 24.58141,9.011784 C 23.105346,8.9530665 21.595551,9.112719 20.093601,9.5145405 13.910767,11.169234 9.66735,16.445697 9.0403935,22.445697 H 11.57756 c 0.603514,-4.871486 4.086924,-9.125398 9.126584,-10.474221 6.22854,-1.666992 12.619961,1.696865 14.848876,7.597864 l -2.469195,0.660321 c -1.136123,-2.745127 -3.425318,-4.757827 -6.136441,-5.615056 l -0.453535,2.56875 c 2.140437,0.789256 3.87658,2.56875 4.511725,4.936542 0.9258,3.4506 -0.798045,6.986143 -3.925783,8.452735 l 0.675538,2.518973 c 4.110945,-1.696308 6.580676,-5.96835 5.99649,-10.372265 l 2.459808,-0.65805 c 0.258173,1.642157 0.181287,3.31965 -0.226137,4.931271 l 2.496645,0.90765 c 0.667395,-2.466235 0.71246,-5.135806 0.0021,-7.781335 C 36.740421,13.619034 30.97761,9.266034 24.58126,9.011784 Z m -0.175285,5.153421 c -0.978515,-0.04157 -1.980408,0.06214 -2.976495,0.328671 -5.257053,1.406829 -8.376585,6.803379 -6.967998,12.0534 0.12771,0.476379 0.288279,0.934521 0.478716,1.373979 l -2.261253,1.356471 c -0.312878,-0.663279 -0.571243,-1.363542 -0.768129,-2.09655 -0.188142,-0.699621 -0.311721,-1.401471 -0.3756,-2.099315 H 9 c 0.070065,0.946051 0.2291145,1.8834 0.475158,2.799579 2.146887,7.999821 10.380564,12.747707 18.391536,10.604357 4.466616,-1.195328 7.920732,-4.280871 9.730698,-8.164478 l -2.498466,-0.908208 c -1.524621,3.116036 -4.340102,5.581629 -7.957677,6.5496 -5.025603,1.344729 -10.157793,-0.585385 -13.123232,-4.481292 l 2.250602,-1.349958 c 2.112322,2.647286 5.512417,4.0881 8.993493,3.627558 l -0.675537,-2.518972 c -2.332629,0.197572 -4.582653,-0.748907 -6.07914,-2.4528 l 2.919174,-1.751313 1.674622,1.864477 3.73421,-1.182514 2.228295,-2.732163 -0.643392,-1.44735 -2.159724,0.683785 -0.989121,1.086407 -1.389774,0.36975 c -0.0018,-6e-4 -0.985564,-1.045992 -0.985564,-1.045992 l -0.485807,-1.351673 0.991392,-1.01897 1.38761,-0.436479 1.590729,-1.611342 -0.998958,-1.229894 -3.451202,0.743529 -2.730453,2.804829 0.871244,2.31045 -2.891595,1.734942 c -0.0855,-0.226179 -0.1605,-0.458829 -0.225,-0.697285 -1.039437,-3.875421 1.263256,-7.85803 5.143354,-8.896907 0.619907,-0.165858 1.242192,-0.246087 1.855092,-0.249022 z"
+     style="fill:url(#linearGradient5);stroke-width:0.0585939"
+     id="path2" />
+</svg>
