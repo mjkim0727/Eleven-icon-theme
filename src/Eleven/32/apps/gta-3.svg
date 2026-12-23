@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="32"
+   height="32"
+   viewBox="0 0 32 32"
+   version="1.1"
+   id="svg5"
+   inkscape:version="1.4.4 (dcaf3e7d9e, 2026-05-05)"
+   sodipodi:docname="gta-3.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview7"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="px"
+     showgrid="false"
+     inkscape:zoom="25.375"
+     inkscape:cx="15.980296"
+     inkscape:cy="16"
+     inkscape:window-width="1920"
+     inkscape:window-height="1014"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg5" />
+  <defs
+     id="defs2">
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient1032"
+       id="linearGradient3"
+       x1="1"
+       y1="3"
+       x2="13"
+       y2="12"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(2,0,0,2,2,1)" />
+    <linearGradient
+       inkscape:collect="always"
+       id="linearGradient962">
+      <stop
+         style="stop-color:#4f4f4f;stop-opacity:1;"
+         offset="0"
+         id="stop958" />
+      <stop
+         style="stop-color:#303030;stop-opacity:1"
+         offset="1"
+         id="stop960" />
+    </linearGradient>
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient962"
+       id="linearGradient5"
+       x1="0"
+       y1="2"
+       x2="14"
+       y2="13"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(2,0,0,2,2,1)" />
+    <linearGradient
+       inkscape:collect="always"
+       id="linearGradient1032">
+      <stop
+         style="stop-color:#f6f5f4;stop-opacity:1"
+         offset="0"
+         id="stop1028" />
+      <stop
+         style="stop-color:#cccccc;stop-opacity:1;"
+         offset="1"
+         id="stop1030" />
+    </linearGradient>
+  </defs>
+  <path
+     id="path1"
+     style="baseline-shift:baseline;display:inline;overflow:visible;vector-effect:none;fill:url(#linearGradient5);stroke:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;enable-background:accumulate;stop-color:#000000"
+     d="M 4,5 C 2.8954762,5.0001104 2.0001104,5.8954762 2,7 v 5 c 1.104e-4,1.104524 0.8954762,1.99989 2,2 h 1 v 4 H 4 c -1.1045238,1.1e-4 -1.9998896,0.895476 -2,2 v 5 c 1.104e-4,1.104524 0.8954762,1.99989 2,2 h 24 c 1.104524,-1.1e-4 1.99989,-0.895476 2,-2 v -5 c -1.1e-4,-1.104524 -0.895476,-1.99989 -2,-2 h -1 v -4 h 1 c 1.104524,-1.1e-4 1.99989,-0.895476 2,-2 V 7 C 29.99989,5.8954762 29.104524,5.0001104 28,5 Z" />
+  <path
+     id="path4"
+     style="fill:url(#linearGradient3);stroke-width:1"
+     d="m 4,7 v 5 h 3 v 8 H 4 v 5 h 24 v -5 h -3 v -8 h 3 V 7 Z m 7,5 h 2 v 8 h -2 z m 8,0 h 2 v 8 h -2 z" />
+</svg>
