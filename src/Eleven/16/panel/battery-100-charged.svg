@@ -48,7 +48,8 @@
      class="ColorScheme-Text"
      d="M 4.9980469,3 A 1.0001,1.0001 0 0 1 4.8945312,3.4472656 L 4.6171875,4 H 12 c 0.553997,0 1,0.4460024 1,1 v 6 c 0,0.553996 -0.446003,1 -1,1 H 2 C 1.4460036,12 1,11.553996 1,11 V 7 5 H 0 v 6 c 0,1.107996 0.89200411,2 2,2 h 10 c 1.107996,0 2,-0.892004 2,-2 v -0.863281 c 1.107997,0 2,-0.892004 2,-2 C 16,7.0287221 15.107997,6.1367188 14,6.1367188 V 5 C 14,3.8920044 13.107996,3 12,3 Z M 4.1171875,5 2.8945312,7.4472656 A 1.0001,1.0001 0 0 1 2,7.9941406 V 11 H 12 V 5 Z" />
   <path
-     style="color:#dedede;fill:currentColor;stroke:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;-inkscape-stroke:none"
+     style="fill:currentColor;stroke:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;-inkscape-stroke:none"
+     class="ColorScheme-Text"
      d="M 2,-3.6657375e-4 V 2.9996334 h 2 l -2,4 v -3 H 0 Z"
      id="path1378" />
 </svg>
